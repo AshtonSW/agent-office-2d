@@ -1,0 +1,85 @@
+{
+  "checks": {
+    "waiting sessions exist in demo": {
+      "pass": true,
+      "detail": "3 waiting"
+    },
+    "\"needs you\" list visible when a session waits": {
+      "pass": true,
+      "detail": ""
+    },
+    "click character → detail panel": {
+      "pass": true,
+      "detail": "panel opened"
+    },
+    "detail shows meta + timeline": {
+      "pass": true,
+      "detail": "5 fields, 5 timeline items"
+    },
+    "waiting session shows waiting state": {
+      "pass": true,
+      "detail": ""
+    },
+    "floor switching": {
+      "pass": true,
+      "detail": "1F → 2F"
+    },
+    "keyboard W jumps to a waiting session": {
+      "pass": true,
+      "detail": ""
+    },
+    "Esc closes panel": {
+      "pass": true,
+      "detail": ""
+    },
+    "390px: no horizontal page overflow": {
+      "pass": true,
+      "detail": "{\"sw\":390,\"cw\":390,\"bodySw\":390}"
+    },
+    "390px: detail sheet fits the screen": {
+      "pass": true,
+      "detail": "8..382"
+    },
+    "reduced motion: switch reflects system setting": {
+      "pass": true,
+      "detail": ""
+    },
+    "console errors: 0": {
+      "pass": true,
+      "detail": ""
+    }
+  },
+  "perf": {
+    "1440x900@2x": {
+      "sessions": 24,
+      "floorShown": 1,
+      "onFloor": 12,
+      "fpsMin": 20,
+      "fpsAvg": 22.8,
+      "renderMsAvg": 4.2,
+      "renderMsMax": 4.99
+    },
+    "1440x900@1x": {
+      "sessions": 25,
+      "floorShown": 1,
+      "onFloor": 12,
+      "fpsMin": 54,
+      "fpsAvg": 57.8,
+      "renderMsAvg": 2.77,
+      "renderMsMax": 3.24
+    }
+  },
+  "files": [
+    "docs/media/office-day.png",
+    "docs/media/office-sunset.png",
+    "docs/media/office-night.png",
+    "docs/media/detail-panel.png",
+    "docs/media/waiting.png",
+    "docs/media/mobile-390.png",
+    "docs/media/mobile-390-detail.png",
+    "docs/media/office-24-sessions.png",
+    "docs/media/demo.gif"
+  ],
+  "consoleErrors": [],
+  "generatedAt": "2026-11-14T05:40:18.817Z"
+}

@@ -18,8 +18,14 @@ Status keys: `[x]` done · `[~]` partial · `[ ]` todo · `[?]` undecided (maint
 4. [x] Characters (2–2.5 heads tall, hash-stable look), 4-way diagonal walking,
        sitting, typing, A* tile pathfinding, behavior rules
 5. [x] Detail panel, activity timeline, search, filters (Claude / Codex, by state)
-6. [x] Synthetic demo mode; [~] README GIF & screenshots (generated from demo)
+6. [x] Synthetic demo mode; [x] README GIF & screenshots (generated from demo by `scripts/capture.mjs`)
 7. [x] Korean / English, reduced motion, keyboard control, 390 px layout
+
+## Verification
+
+- [x] Unit tests, browser checks, 24-session frame timing — see `docs/verification.md`
+- [ ] Real-machine check of the Claude Code reader (`npm run probe` on macOS)
+- [ ] 60 fps on a real GPU, Safari/Firefox, Linux/Windows paths
 
 ## Phase 2 — send instructions (research only, needs maintainer approval)
 

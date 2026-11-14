@@ -381,12 +381,12 @@ function renderPanel() {
   const st = displayState(s);
   $('pName').textContent = s.name;
   const badges = $('pBadges');
-  badges.replaceChildren(
+  badges.replaceChildren(...[
     el('span', { class: `pill ${s.provider}`, text: s.provider === 'claude' ? 'Claude Code' : 'Codex' }),
     el('span', { class: 'pill', text: t.surface[s.surface] ?? s.surface }),
     el('span', { class: `pill state-${st}`, text: stateLabel(st) }),
     s.estimated ? el('span', { class: 'pill est', text: t.estimated, title: t.estimatedHint }) : null,
-  );
+  ].filter(Boolean));
   $('pEstimated').hidden = !s.estimated;
   $('pEstimated').textContent = t.estimatedHint;
   const meta = $('pMeta');
@@ -591,14 +591,14 @@ window.__office = {
   setFloor,
   ids: () => [...app.agents.keys()],
   waitingIds: () => liveSessions().filter((s) => s.state === 'waiting').map((s) => s.id),
-  screenOf: (id) => { const a = app.agents.get(id)?.agent; if (!a) return null; return { floor: a.floor, ...cam.toView(...Object.values(toScreenPos(a))) }; },
+  /** View-space center of a character's hit box (for automated click tests). */
+  screenOf: (id) => {
+    const h = app.hits.find((x) => x.id === id);
+    if (!h) return null;
+    return cam.toView(h.hit.x + h.hit.w / 2, h.hit.y + h.hit.h * 0.6);
+  },
+  floorOf: (id) => app.agents.get(id)?.agent.floor ?? null,
+  selected: () => app.selectedId,
 };
-
-function toScreenPos(agent) {
-  // feet position projected; used by automated click tests
-  const x = (agent.pos.x - agent.pos.y) * 32;
-  const y = (agent.pos.x + agent.pos.y) * 16 - 20;
-  return { x, y };
-}
 
 export { intentFor };

@@ -13,10 +13,7 @@ export function mulberry32(seed) {
   };
 }
 
-const PROJECTS = [
-  'moon-bakery', 'paper-planes', 'tidepool-api', 'cactus-ui', 'lantern-docs',
-  'otter-cli', 'mint-garden', 'pebble-sync',
-];
+const PROJECTS = ['moon-bakery', 'paper-planes', 'tidepool-api', 'cactus-ui', 'lantern-docs', 'otter-cli'];
 
 const TASKS = [
   'Add dark mode toggle to settings', 'Fix flaky date parsing test', 'Refactor cart reducer',

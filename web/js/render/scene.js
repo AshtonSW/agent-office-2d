@@ -143,7 +143,7 @@ export function renderScene(ctx, w) {
       if (!d.screen || d.screen.state === 'off') continue;
       const p = toScreen(d.screen.x, d.screen.y, d.screen.z);
       const col = d.screen.state === 'waiting' ? '#ffcf40' : d.screen.state === 'working' ? '#7fd3ff' : '#8aa0e0';
-      glow(ctx, p.x, p.y, d.screen.state === 'idle' ? 26 : 40, col, (d.screen.state === 'idle' ? 0.12 : 0.28) * w.sky.glow);
+      glow(ctx, p.x, p.y, d.screen.state === 'idle' ? 22 : 32, col, (d.screen.state === 'idle' ? 0.08 : d.screen.state === 'waiting' ? 0.26 : 0.16) * w.sky.glow);
     }
     const lamp = toScreen(0.45, 7.5, 46);
     glow(ctx, lamp.x, lamp.y, 70, '#ffcf8a', 0.3 * w.sky.glow);

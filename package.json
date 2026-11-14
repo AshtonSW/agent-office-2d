@@ -1,0 +1,33 @@
+{
+  "name": "agent-office",
+  "version": "0.1.0",
+  "description": "An isometric miniature office that shows your local Claude Code and Codex sessions as tiny coworkers.",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "agent-office": "bin/agent-office.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "web",
+    "README.md",
+    "README.ko.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node bin/agent-office.js",
+    "demo": "node bin/agent-office.js --demo",
+    "test": "node --test test/",
+    "probe": "node scripts/probe.js"
+  },
+  "keywords": [
+    "claude-code",
+    "codex",
+    "dashboard",
+    "isometric",
+    "agents"
+  ]
+}

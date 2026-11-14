@@ -20,7 +20,7 @@
   "scripts": {
     "start": "node bin/agent-office.js",
     "demo": "node bin/agent-office.js --demo",
-    "test": "node --test test/",
+    "test": "node --test \"test/**/*.test.js\"",
     "probe": "node scripts/probe.js"
   },
   "keywords": [

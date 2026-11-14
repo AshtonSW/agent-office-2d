@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <title>agent office</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app" class="app" data-phase="day">
+    <canvas id="office" class="office" tabindex="0" role="application" aria-describedby="canvasHelp"></canvas>
+    <p id="canvasHelp" class="sr-only"></p>
+
+    <header class="bar">
+      <div class="brand">
+        <span class="logo" aria-hidden="true"></span>
+        <h1 data-i18n="title">agent office</h1>
+        <span id="modeBadge" class="badge" hidden></span>
+      </div>
+      <div id="counts" class="counts" role="status" aria-live="polite"></div>
+      <div class="tools">
+        <label class="search">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="5.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13.2 13.2 17 17" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <span class="sr-only" data-i18n="searchLabel"></span>
+          <input id="q" type="search" autocomplete="off" spellcheck="false">
+        </label>
+        <button id="menuBtn" class="icon-btn" aria-haspopup="true" aria-expanded="false" aria-controls="menu">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="4" cy="10" r="1.8"/><circle cx="10" cy="10" r="1.8"/><circle cx="16" cy="10" r="1.8"/></svg>
+          <span class="sr-only">Menu</span>
+        </button>
+      </div>
+    </header>
+
+    <div class="filters" role="toolbar" aria-label="Filters">
+      <div class="chips" id="providerChips" role="radiogroup"></div>
+      <div class="chips" id="stateChips" role="radiogroup"></div>
+    </div>
+
+    <section id="needs" class="needs" hidden>
+      <h2 class="needs-title" data-i18n="needsYouList"></h2>
+      <div id="needsList" class="needs-list"></div>
+    </section>
+
+    <nav id="floors" class="floors" aria-label="Floors"></nav>
+
+    <div class="zoom" role="group">
+      <button id="zoomIn" class="icon-btn" data-i18n-label="zoomIn">+</button>
+      <button id="zoomOut" class="icon-btn" data-i18n-label="zoomOut">−</button>
+      <button id="zoomFit" class="icon-btn" data-i18n-label="fit">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7V3h4M13 3h4v4M17 13v4h-4M7 17H3v-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+
+    <aside id="panel" class="panel" hidden aria-labelledby="pName" tabindex="-1">
+      <button id="pClose" class="icon-btn close" data-i18n-label="close">×</button>
+      <div class="p-head">
+        <canvas id="pAvatar" class="avatar" width="72" height="72" aria-hidden="true"></canvas>
+        <div class="p-title">
+          <h2 id="pName"></h2>
+          <div id="pBadges" class="p-badges"></div>
+        </div>
+      </div>
+      <p id="pEstimated" class="p-estimated" hidden></p>
+      <dl id="pMeta" class="p-meta"></dl>
+      <h3 class="p-sub" data-i18n="timeline"></h3>
+      <ol id="pTimeline" class="timeline"></ol>
+    </aside>
+
+    <div id="menu" class="menu" hidden>
+      <label class="menu-row"><span data-i18n="language"></span>
+        <select id="langSel"><option value="ko">한국어</option><option value="en">English</option></select>
+      </label>
+      <label class="menu-row"><span data-i18n="sky"></span>
+        <select id="skySel"></select>
+      </label>
+      <label class="menu-row switch"><span data-i18n="motion"></span>
+        <input id="motionChk" type="checkbox" role="switch">
+      </label>
+      <button id="helpBtn" class="menu-row link" data-i18n="shortcuts"></button>
+    </div>
+
+    <dialog id="help" class="help">
+      <h2 data-i18n="shortcuts"></h2>
+      <dl id="helpList"></dl>
+      <form method="dialog"><button class="pill" data-i18n="close"></button></form>
+    </dialog>
+
+    <div id="empty" class="empty" hidden>
+      <h2 data-i18n="emptyTitle"></h2>
+      <p data-i18n="emptyBody"></p>
+    </div>
+    <div id="conn" class="conn" role="status" hidden></div>
+
+    <ul id="roster" class="sr-only" aria-label="Sessions"></ul>
+  </div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

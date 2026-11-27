@@ -36,12 +36,16 @@ agent office는 이 질문에 한눈에 답합니다. 타자를 치면 작업 �
 |---|---|---|
 | ![낮의 사무실](docs/media/office-day.png) | ![노을 진 사무실](docs/media/office-sunset.png) | ![밤의 사무실](docs/media/office-night.png) |
 
+| 대기 중인 세션 | 상세 창 | 휴대폰 (390px) |
+|---|---|---|
+| ![물음표 말풍선을 띄운 세션과 "나를 기다리는 세션" 목록](docs/media/waiting.png) | ![상태·폴더·브랜치·최근 활동을 보여 주는 상세 창](docs/media/detail-panel.png) | ![390px 휴대폰 화면의 사무실](docs/media/mobile-390.png) |
+
 ## 빠른 시작
 
 **Node.js 22 이상**이 필요합니다. 설치 단계도, 의존성도 없습니다.
 
 ```bash
-git clone <이 저장소> agent-office && cd agent-office
+git clone https://github.com/AshtonSW/agent-office-2d.git && cd agent-office-2d
 npm start          # 실제 세션 → http://127.0.0.1:4777
 npm run demo       # 합성 데이터 (디스크에서 아무것도 읽지 않음)
 ```
@@ -97,4 +101,4 @@ node scripts/capture.mjs       # 브라우저 확인 + README 이미지 (개발�
 
 ## 라이선스
 
-아직 정하지 않았습니다.
+[MIT](LICENSE)

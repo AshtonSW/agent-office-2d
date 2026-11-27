@@ -37,12 +37,16 @@ session is waiting for you. Someone dozing on the sofa has been idle for a while
 |---|---|---|
 | ![Office during the day](docs/media/office-day.png) | ![Office at sunset](docs/media/office-sunset.png) | ![Office at night](docs/media/office-night.png) |
 
+| Waiting session | Detail panel | Phone (390 px) |
+|---|---|---|
+| ![A session waiting with a question bubble and the "Needs you" list](docs/media/waiting.png) | ![Detail panel with state, folder, branch and recent activity](docs/media/detail-panel.png) | ![Office on a 390 px phone screen](docs/media/mobile-390.png) |
+
 ## Quick start
 
 Requires **Node.js 22+**. No install step, no dependencies.
 
 ```bash
-git clone <this repo> agent-office && cd agent-office
+git clone https://github.com/AshtonSW/agent-office-2d.git && cd agent-office-2d
 npm start          # your real sessions → http://127.0.0.1:4777
 npm run demo       # synthetic sessions, nothing read from disk
 ```
@@ -101,4 +105,4 @@ Not yet verified: Claude Code file layout on a real machine, Linux/Windows agent
 
 ## License
 
-Not chosen yet.
+[MIT](LICENSE)

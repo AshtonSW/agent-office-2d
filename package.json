@@ -3,6 +3,8 @@
   "version": "0.1.0",
   "description": "An isometric miniature office that shows your local Claude Code and Codex sessions as tiny coworkers.",
   "private": true,
+  "license": "MIT",
+  "repository": "github:AshtonSW/agent-office-2d",
   "type": "module",
   "bin": {
     "agent-office": "bin/agent-office.js"
